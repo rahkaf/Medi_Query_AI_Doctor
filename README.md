@@ -39,7 +39,7 @@ MediQuery is an advanced medical information retrieval system that leverages Ret
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/MediQuery.git
+   git clone https://github.com/rahkaf/Medi_Query_AI_Doctor.git
    cd MediQuery
    ```
 
